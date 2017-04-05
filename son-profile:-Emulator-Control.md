@@ -13,8 +13,8 @@ The `emulator.py` found in `son-cli/src/son/profile/emulator.py` provides method
 8. remove results on the remote host (cleanup)
 
 ## Requirements
-To use the emulator, the [[son profile config file|Profile-Config-File]] has to be configured to contain a description of all remote hosts in the target_platforms section.  
-Furthermore, the remote hosts and the local client have to be configured to meet the [[requirements|Profile-Config-File#requirements]].  
+To use the emulator, the [[son profile config file|son-profile:-Configuration-file]] has to be configured to contain a description of all remote hosts in the target_platforms section.  
+Furthermore, the remote hosts and the local client have to be configured to meet the [[requirements|son-profile:-Configuration-file#requirements]].  
 Every remote host is only used for one package at a time. If all hosts are busy, starting another experiment will cause the program to wait until a host is idle.
 
 ## Usage in Code
