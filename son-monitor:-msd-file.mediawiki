@@ -7,7 +7,7 @@ It is a dedicated, customizable file since the monitor requirements of a service
 The MSD file can be used to dynamically change the monitored parameters of a deployed service in <code>son-emu</code> without having to interrupt or re-deploy the service.
 It is given as input to <code>son-monitor</code> who will parse it, initialize the export of the required metrics, translate it to a Grafana dashboard and configure the correct Prometheus queries to get the values out of the Database.
 
-The structure of the file is given in [[fig:msdfileer]]. Two major classes of metrics can be specified:
+The structure of the file is given in the figure at the bottom of the page. Two major classes of metrics can be specified:
 
 * '''VNF metrics''': This type of metrics is related to a VNF, interface or service as a whole, grouped per metric type. This can be used to compare the same metric type for different VNFs or interfaces. 
 
@@ -43,7 +43,7 @@ The structure of the file is given in [[fig:msdfileer]]. Two major classes of me
 |}
 
 * '''NSD link metrics''': This type of metrics is related to the network/flow statistics in the emulated service, grouped per metric type. This can be used to compare in detail different types of network traffic/flows on the same or different links/chains. If the link is not a pre-defined chain in the NSD, it cannot be monitored.
-[[tab:nsdmetrics]] explains the NSD link Metrics which differ from the VNF metrics above.
+Below table explains the NSD link Metrics which differ from the VNF metrics above.
 
 
 {| class="wikitable"
@@ -71,10 +71,11 @@ The structure of the file is given in [[fig:msdfileer]]. Two major classes of me
 |-
 | match
 | string (OpenFlow based match entry)
-| Specify flow using the same syntax as OpenVSwitch [[WikiBibliography#ovsflowsyntax]].
+| Specify flow using the same syntax as [[http://openvswitch.org/support/dist-docs/ovs-ofctl.8.txt|OpenVSwitch]].
 If match is empty, total interface counter is used.
 |-
 |}
 
-![msd file structure](https://github.com/sonata-nfv/son-cli/blob/master/figures/msd_file.png)
-[https://github.com/sonata-nfv/son-cli/blob/master/figures/msd_file.png]
+* The complete '''msd file structure''' is illustrated below:
+[[https://github.com/sonata-nfv/son-cli/blob/master/figures/msd_file.png|alt=msd file structure]]
+
