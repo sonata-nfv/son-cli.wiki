@@ -1,6 +1,6 @@
 # Son-profile: passive mode
 This section describes the passive mode of the son-profile tool.
-This mode dynamically updates a service which is deployed in the emulator. Resource allocation can be dynamically adjusted. Functional tests can be generated and the set of monitored metrics can be specified. During the tests, the monitored metrics will be statistically analyzed and a summary of the measured results will be generated, giving an indication of the VNF's performance and used resources.
+This mode dynamically updates a service which is pre-deployed in the emulator. Resource allocation can be dynamically adjusted. Functional tests can be generated and the set of monitored metrics can be specified. During the tests, the monitored metrics will be statistically analyzed and a summary of the measured results will be generated, giving an indication of the VNF's performance and used resources.
 
 ## PED file structure
 Profiling experiment descriptors (PED) are YAML-based description files that define how a given network service should be automatically profiled.
@@ -12,10 +12,12 @@ At the end of this section is an example ped file.
 * `time_limit`: each test run will last this period of seconds. During this period the specific test traffic is generated and metrics are gathered. Statistics such as average and confidence interval are calculated over this interval for each metric.
 
 * `measurement_points`: Each item in reflects a VNF in the service for which several configurations need to executed during each test run.
-** `name`: Name of the VNF in the emulator for which the configuration will be adapted.
-** `configuration`: List of general configuration commands that are executed once, at the beginning of the profiling. 
-** `cmd`: Configuration command that is executed at the start of each test run.
-** `cmd_order`: VNF order for which the `cmd` needs to be executed.
+  * `name`: Name of the VNF in the emulator for which the configuration will be adapted.
+  * `configuration`: List of general configuration commands that are executed once, at the beginning of the profiling. 
+  * `cmd`: Configuration command that is executed at the start of each test run.
+  * `cmd_order`: VNF order for which the `cmd` needs to be executed.
+
+* `resource_limitations`: For each of the VNFs in the service, resource limitations can be specified.
 
 * `input_metrics`: MSD file that describes the metrics to be monitored for the 'input' traffic of the service. These metrics reflect the generated traffic or resource constraints that are given as input to the service during the test runs.
 The MSD file is explained [here](https://github.com/sonata-nfv/son-cli/wiki/son-monitor:-msd-file).
@@ -89,6 +91,23 @@ service_experiments:
           - "ethtool -K port1 tx off"
         cmd: 'python iperf_server.py "-s -u -i1 -fm"'
         cmd_order: 1
+#
+# Additional resource limitations for the VNFs in the service.
+#
+     resource_limitations:
+       - function: "ovs1"
+        cpu_bw: "${0.4 to 0.8 step 0.1}"
+        cpu_cores: 1
+        #mem_limit: "${256, 512}m"
+        mem_limit: 256m
+      - function: "ns_port0"
+        cpu_bw: 0.2
+        cpu_cores: 1
+        mem_limit: 512m
+      - function: "ns_port1"
+        cpu_bw: 0.2
+        cpu_cores: 1
+        mem_limit: 512m
     input_metrics: "msd_input.yml"
     output_metrics: "msd_output.yml"
     profile_calculations:
