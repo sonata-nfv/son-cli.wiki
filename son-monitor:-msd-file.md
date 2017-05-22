@@ -7,7 +7,7 @@ It is a dedicated, customizable file since the monitor requirements of a service
 The MSD file can be used to dynamically change the monitored parameters of a deployed service in <code>son-emu</code> without having to interrupt or re-deploy the service.
 It is given as input to <code>son-monitor</code> who will parse it, initialize the export of the required metrics, translate it to a Grafana dashboard and configure the correct Prometheus queries to get the values out of the Database.
 
-The structure of the file is given in [[fig:msdfileer]]. It can be seen that two major classes of metrics can be specified:
+The structure of the file is given in [[fig:msdfileer]]. Two major classes of metrics can be specified:
 
 * '''VNF metrics''': This type of metrics is related to a VNF, interface or service as a whole, grouped per metric type. This can be used to compare the same metric type for different VNFs or interfaces. 
 
@@ -76,4 +76,5 @@ If match is empty, total interface counter is used.
 |-
 |}
 
-[[File:msd_file.png|800px|Different functional blocks in the SDK monitoring framework]]
+
+[https://github.com/sonata-nfv/son-cli/blob/master/figures/msd_file.png]
