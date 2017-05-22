@@ -19,10 +19,10 @@ At the end of this section is an example ped file.
 
 * `resource_limitations`: For each of the VNFs in the service, resource limitations can be specified.
 
-* `input_metrics`: MSD file that describes the metrics to be monitored for the 'input' traffic of the service. These metrics reflect the generated traffic or resource constraints that are given as input to the service during the test runs.
+* `input_metrics`: MSD file that describes the metrics to be monitored for the 'input' traffic of the service. These metrics reflect the generated traffic or resource constraints that are given as input to the service during the test runs. These metrics can be monitored during the test using Grafana. 
 The MSD file is explained [here](https://github.com/sonata-nfv/son-cli/wiki/son-monitor:-msd-file).
 
-* `output_metrics`: MSD file that describes metrics to be monitored during the test runs. These metrics reflect the effects or load induced by the generated traffic.  
+* `output_metrics`: MSD file that describes metrics to be monitored during the test runs. These metrics reflect the effects or load induced by the generated traffic. These metrics can be monitored during the test using Grafana.   
 
 * `profile_calculations`: For each of the items in this field, a plot is made at the end of the profiling run, 
 
@@ -108,8 +108,14 @@ service_experiments:
         cpu_bw: 0.2
         cpu_cores: 1
         mem_limit: 512m
+#
+# Metrics that need to be monitored during the profiling tests
+#
     input_metrics: "msd_input.yml"
     output_metrics: "msd_output.yml"
+#
+# Metrics for which a plotted analysis is made
+#
     profile_calculations:
       - name: "ovs1_profile"
         input_metric: "rx_packet_rate@ovs1:port0"
