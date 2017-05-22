@@ -76,3 +76,4 @@ If match is empty, total interface counter is used.
 |-
 |}
 
+[[File:msd_file.png|800px|Different functional blocks in the SDK monitoring framework]]
