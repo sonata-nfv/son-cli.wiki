@@ -76,5 +76,5 @@ If match is empty, total interface counter is used.
 |-
 |}
 
-
+![msd file structure](https://github.com/sonata-nfv/son-cli/blob/master/figures/msd_file.png)
 [https://github.com/sonata-nfv/son-cli/blob/master/figures/msd_file.png]
