@@ -24,7 +24,7 @@ The MSD file is explained [here](https://github.com/sonata-nfv/son-cli/wiki/son-
 
 * `output_metrics`: MSD file that describes metrics to be monitored during the test runs. These metrics reflect the effects or load induced by the generated traffic. These metrics can be monitored during the test using Grafana.   
 
-* `profile_calculations`: For each of the items in this field, a plot is made at the end of the profiling run, 
+* `profile_calculations`: For each of the items in this field, a plot is made at the end of the profiling run. Each plot needs a specification of which metrics to put on the X/Y axis.
 
 
 ## Passive mode options
