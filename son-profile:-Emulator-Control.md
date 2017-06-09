@@ -19,9 +19,10 @@ Every remote host is only used for one package at a time. If all hosts are busy,
 
 ## Usage in Code
 ### Initialization
-To initialize the emulator, it requires a dictionary containing the description of the remote hosts.  
+To initialize the emulator, it requires a dictionary containing the description of the remote hosts. 
 The dictionary can be created from the son profile config file using a yaml parser, however it cannot create it on its own if given a file.  
 The dictionary has to either contain the keywords `descriptor_version` and `target_platforms` with the descriptions of remote hosts in the `target_platforms` section or just the remote host descriptions.
+The other parameter `remote_logging`is a boolean which determines if logs given by the remote host are shown as logs locally as well. (Warning: All logs provided by the remote host will be shown after the execution is done and are output as Error even if everything runs normally.)
 
 ### Run a single experiment
 The object method `do_experiment` is used to run a single experiment using the specified parameters. It is recommended to specify the `runtime`, as the default value is very short and meant for debugging purposes.  
