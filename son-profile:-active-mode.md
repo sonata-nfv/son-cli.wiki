@@ -18,7 +18,7 @@ Available flags are:
 * `--no-generation`: Disables package generation. Can not be set if `--no-execution` is not set.
 * `--no-execution`: Disables package execution.
 * `--generator generator`: Specifies which package generator is used. Default is `sonata`.
-* `-c path, --config path`: Specify the path to the [[son-profile config file|Profile-Config-File]]. Path is either absolute or relative to script file.
+* `-c path, --config path`: Specify the path to the son-profile config file. Path is either absolute or relative to script file.
 
 ## Example Usage 
 The following CLI examples illustrate the usage of son-profile. 
