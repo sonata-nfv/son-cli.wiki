@@ -4,6 +4,7 @@ The SONATA SDK has two possibilities to retrieve monitoring data from the SP:
 * **Asynchronous request**: Using the REST API of the Gatekeeper, a request can be made to the Monitoring Manager to return a list of monitored metrics stored in the metrics database (eg. metric gathered during the last 5 mins). 
 * **Synchronous stream**: This is implemented by streaming (during a limited time-frame) real-time monitored data. 
 
+These commands are a wrapper for the Gatekeeper API documented [here](https://github.com/sonata-nfv/son-gkeeper/wiki/Function-instance-monitoring-feature)
 ## Asynchronous request 
 
 ## Synchronous request
