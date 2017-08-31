@@ -1,7 +1,10 @@
 The son-workspace tool plays two major roles, the creation and management of a development workspace/environment and the creation of projects. A workspace contains a user-specific configuration which can be used for the creation and maintenance of multiple projects.
 
+# Workflow
 
-Create workspaces and projects
+The current usage of the tools follows a simple workflow that start with the creation of a workspace. In order to do that, the developer should invoke the son-workspace tool with the --init option. This creates a new workspace. The developer should then check the created files and edit them where needed, as the workspace contains personal information. The next step is the creation of a project. In order to do so the developer should invoke the son-workspace tool with the --project option. The new project can be committed to source control and shared with other developers. A basic workspace workflow is shown in fig:son-workspace-tool.
+
+# Usage
 
 This tool is responsible to create workspaces and generate project layouts.
 
