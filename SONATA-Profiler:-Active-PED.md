@@ -1,6 +1,8 @@
 # PED File for active profiling
 
-TODO
+_Profiling experiment descriptors (PED)_ are YAML-based description files that define how a given network service should be automatically profiled. Each PED has some high-level descriptions fields, such as vendor, name, version, and thus follows the general design of all SONATA description files. In addition, a PED file contains a _service_package_ field which contains a path to the service package to be used. In each PED file, a developer can define several service and/or function experiments. A service experiment is used to test or profile a complete network service chain which may consist of multiple VNFs. A function experiment, in contrast, is used to test or profile a singe function (a VNF) that is part of the given service. Each experiment contains a reference that either references the service (NSD) or function (VNFD) that should be used. Further, an experiment contains parameters, like experiment _duration_ or a _time_limit_ to define how long each configuration will be tested. Inside each experiment, a developer specifies the measurement points (MP) that should be connected to the service or function in order to send test traffic through them. Additionally, resource limitations can be specified to test VNFs with different resource configurations, e.g., test `eu.sonata-nfv.fw-vnf.0.1` with 64 and 128 MB memory to obtain information about its scaling behaviour.
+
+
 
 ## Example PED File
 
