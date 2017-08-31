@@ -6,11 +6,11 @@ The basic idea of son-profile is to deploy network services on SONATA’s emulat
 
 1. [Overview](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Profiler:-Overview)
 2. Active Profiling
-    1. aaa
-    2. bbb
-3. Passive Profiling
-    1. aaa
-    2. bb
+    1. [Environment setup]
+    2. [Configuration]
+    3. [PED File]
+    4. [Walkthrough]
+3. [Passive Profiling](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Profiler:-Passive-profiling)
 
 ## References
 
