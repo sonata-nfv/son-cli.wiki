@@ -37,11 +37,9 @@ version: '0.05'
 ```
 For instance, the `service_platforms` configuration tree will be used by the son-access tool for defining authentication parameters in a particular Service Platform. Another example are the `schemas_local_master`, 
 `schemas_remote_master` and `validate_watchers` configurations, used by the son-validate tool to specify the location of the descriptor schemas and projects which will be monitored.
-A comprehensive description of these configuration can be found in the respective tool documentation.
+A comprehensive description of these configuration can be found in the documentation of the respective tool.
 
 # Usage
-
-This tool is responsible to create workspaces and generate project layouts.
 
 ```sh
 usage: son-workspace [-h] [--init] [--workspace WORKSPACE] [--project PROJECT]
