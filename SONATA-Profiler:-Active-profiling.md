@@ -1,5 +1,5 @@
 ## Setup
-The active mode of son-profile requires a setup in which son-profile can access one (or more) son-emu installations on a remote host (or in a VM) to execute its experiments as shown in the following figure:
+The active mode of son-profile requires a setup in which son-profile can access one (or more) son-emu installations on a remote host (or in a VM) to execute its experiments as shown in the following figure. Please check the [walkthrough](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Profiler:-Active-Walkthrough) page to get further information on how to set up the environment.
 
 ```
                         +-----------+
