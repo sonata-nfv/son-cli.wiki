@@ -15,6 +15,63 @@ Each tools is driven for a specific purpose, described as follows:
 
 ## Installation
 
+We currently provide repositories for Ubuntu Trusty (14.04), Ubuntu Xenial (16.04) and CentOS 7. For the remaining OS's please use python setuptools.
+
+### Ubuntu Trusty (14.04) and Xenial (16.04)
+To install the SONATA CLI toolset in Ubuntu follow these steps:
+
+1. Add the new GPG key
+	```sh
+	sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 8EC0731023C1F15B
+	```
+    
+2. Add a source entry for your Ubuntu OS.
+    For now, supported distributions are supported:
+    
+- Ubuntu Trusty 14.04 (LTS)
+    ```sh
+    echo "deb http://repo.sonata-nfv.eu ubuntu-trusty main" | sudo tee -a /etc/apt/sources.list
+    ```
+    
+- Ubuntu Xenial 16.04 (LTS)
+    ```sh
+    echo "deb http://repo.sonata-nfv.eu ubuntu-xenial main" | sudo tee -a /etc/apt/sources.list
+    ```
+    
+3. Update and install
+    ```sh
+    sudo apt-get update
+    sudo apt-get install sonata-cli
+    ```
+### CentOS 7
+To install the SONATA CLI toolset in CentOS 7 follow these steps:
+1. Install EPEL
+    ```sh
+    yum install epel-release
+    ```
+2. Create a repository entry file in `/etc/yum.repo.d/sonata.repo` with the following content:
+    ```sh
+    [sonata-repo]
+    name=SONATA Repository
+    baseurl=http://rpmrepo.sonata-nfv.eu/repo/
+    enabled=1
+    gpgcheck=0
+    ```
+    Note: currently the repository is not GPG signed (future work)
+3. Install CLI
+    ```sh
+    yum install sonata-cli
+    ```
+
+### All dists (using setuptools)
+
+The SONATA CLI toolset can also be installed via the Python setup script:
+```
+git clone http://github.com/sonata-nfv/son-cli
+cd son-cli
+python3 setup.py install
+```
+
 ## Contact information
 
 * son-workspace, son-package, son-validate, son-access: Luís Conceição ([@lconceicao](https://github.com/lconceicao))
