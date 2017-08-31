@@ -1,3 +1,4 @@
+Welcome to the Command-Line-Interface (CLI) tools of the SONATA SDK.
 # son-cli
 
 TODO describe SDK, and son-cli idea
