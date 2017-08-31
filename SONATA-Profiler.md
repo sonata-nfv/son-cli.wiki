@@ -4,10 +4,18 @@ The basic idea of son-profile is to deploy network services on SONATA’s emulat
 
 ## Documentation
 
-1. xx
-2. xx
-3. xx
-4. xx
+1. Overview
+2. Active Profiling
+2.1 aaa
+2.2 bbb
+3. Passive Profiling
+3.1 aaa
+3.2 bb
 
 ## References
 
+* S. v. Rossem, W. Tavernier, M. Peuster, D. Colle, M. Pickavet and P. Demeester: Monitoring and debugging using an SDK for NFV-powered telecom applications. IEEE Conference on Network Function Virtualization and Software Defined Networks (NFV-SDN), Palo Alto, CA, USA, Demo Session. (2016)
+
+* M. Peuster, H. Karl: Understand Your Chains: Towards Performance Profile-based Network Service Management. Accepted in Fifth European Workshop on Software Defined Networks (EWSDN). IEEE. (2016)
+
+* M. Peuster and H. Karl: Profile Your Chains, Not Functions: Automated Network Service Profiling in DevOps Environments. IEEE Conference on Network Function Virtualization and Software Defined Networks (NFV-SDN), Berlin, Germany. (2017)
