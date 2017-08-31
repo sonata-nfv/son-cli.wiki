@@ -10,7 +10,7 @@ Each tools is driven for a specific purpose, described as follows:
 2. [son-package](https://github.com/sonata-nfv/son-cli/wiki/son%E2%80%90package) - project packaging
 3. [son-validate]() - validate the syntax, integrity and topology of SONATA SDK projects, packages, services and functions
 4. [son-access](https://github.com/sonata-nfv/son-cli/wiki/son%E2%80%90access) - authentication in the Service Platform; uploading and retrieval of resources from the Service Platform and the Emulation Platform
-5. [[son-monitor]] (TODO Steven)
+5. [[son-monitor]](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Monitor:-Getting-data-from-the-Service-Platform) (TODO Steven)
 6. [son-profile](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Profiler) - deployment of network services on SONATA’s Emulation platform and performance testing
 
 ## Installation
