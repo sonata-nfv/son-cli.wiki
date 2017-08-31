@@ -2,7 +2,7 @@ The son-workspace tool plays two major roles, the creation and management of a d
 
 # Workflow
 
-The current usage of the tools follows a simple workflow that start with the creation of a workspace. In order to do that, the developer should invoke the son-workspace tool with the --init option. This creates a new workspace. The developer should then check the created files and edit them where needed, as the workspace contains personal configurations. The next step is the creation of a project. In order to do so the developer should invoke the son-workspace tool with the `--project` option.
+The current usage of the tools follows a simple workflow that start with the creation of a workspace. In order to do that, the developer should invoke the son-workspace tool with the `--init` option. This creates a new workspace. The developer should then check the created files and edit them where needed, as the workspace contains personal configurations. The next step is the creation of a project. In order to do so the developer should invoke the son-workspace tool with the `--project` option.
 
 # Usage
 
