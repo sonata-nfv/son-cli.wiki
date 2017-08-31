@@ -11,7 +11,7 @@ Each tools is driven for a specific purpose, described as follows:
 3. [[son-validate]] (TODO Luis)
 4. [[son-access]] (TODO Luis)
 5. [[son-monitor]] (TODO Steven)
-6. [son-profile](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Profiler)
+6. [son-profile](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Profiler) - deploy network services on SONATA’s Emulation platform and perform load testing under different scenarios
 
 ## Contact information
 
