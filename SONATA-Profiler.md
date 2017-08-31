@@ -6,11 +6,11 @@ The basic idea of son-profile is to deploy network services on SONATA’s emulat
 
 1. Overview
 2. Active Profiling
-  1. aaa
-  2. bbb
+    1. aaa
+    2. bbb
 3. Passive Profiling
-  1. aaa
-  2. bb
+    1. aaa
+    2. bb
 
 ## References
 
