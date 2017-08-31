@@ -4,6 +4,7 @@ Welcome to the Command-Line-Interface (CLI) tools of the SONATA SDK.
 This module provides a set of tools to help the developer on the creation, deployment and monitoring of services and functions for the SONATA platform.
 
 ## Documentation
+Each tools is driven for a specific purpose, described as follows:
 
 1. [[son-workspace]] (TODO Luis)
 2. [[son-package]] (TODO Luis)
