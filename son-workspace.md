@@ -1,9 +1,6 @@
 The son-workspace tool plays two major roles, the creation and management of a development workspace/environment and the creation of projects. A workspace contains a user-specific configuration which can be used for the creation and maintenance of multiple projects.
 
 
-
-#son-workspace
-
 Create workspaces and projects
 
 This tool is responsible to create workspaces and generate project layouts.
