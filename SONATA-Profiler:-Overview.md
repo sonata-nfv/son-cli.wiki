@@ -39,7 +39,7 @@ number of cores assigned to a VNF. The _descriptor engine_ itself offers a plugi
 for service description generators so that our profiler becomes service
 descriptor agnostic and can be extended to third-party description formats.
 
-TODO figure
+![architecture active profiler](fig/D33_son-profile-system.png)
 
 In the third step, the previously generated service configurations are
 deployed one after the other on the target platform(s) using the
@@ -92,7 +92,7 @@ shown in the figure, the second approach has a much cleaner design and
 simplifies the generator implementation. However, it requires that the
 target platform supports hierarchical service structures.
 
-TODO figure
+![package gen](fig/D33_son-profile-active-embedding.png)
 
 ## Passive Mode
 The _passive_ execution mode of <code>son-profile</code> is used to dynamically control and monitor a service which is pre-deployed in the SONATA emulator.
@@ -101,7 +101,7 @@ In the following figure we see the results of such a passive profile run.
 Each measurement point indicates one functional test, where the VNF or service was loaded with a fixed traffic rate during a specified period. 
 On the X-axis the average input load is given, on the Y-axis the measured average CPU load. Error bars indicate the 95% confidence interval of the measurement point. We can see that the confidence interval increases as the host is experiencing more load. This is an important indication, as an overloaded host will not generate representative performance data of the VNF skewnessmonitor.
 
-TODO figure
+![passive results](fig/D33_sonprofile_passive.PNG)
 
 ### Passive mode options
 The basic usage the passive profiling mode is via following CLI command,
