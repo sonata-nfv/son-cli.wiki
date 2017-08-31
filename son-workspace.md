@@ -14,7 +14,7 @@ log_level: INFO
 name: SONATA Workspace
 platforms_dir: platforms
 projects_dir: projects
-schemas_local_master: /home/lconceicao/.son-schema
+schemas_local_master: /home/user/.son-schema
 schemas_remote_master: https://raw.githubusercontent.com/sonata-nfv/son-schema/master/
 service_platforms:
   sp1:
