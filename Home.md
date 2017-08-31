@@ -7,9 +7,9 @@ This module provides a set of tools to help the developer on the creation, deplo
 Each tools is driven for a specific purpose, described as follows:
 
 1. [son-workspace](https://github.com/sonata-nfv/son-cli/wiki/son-workspace) - creation and management of a development workspace/environment and creation of projects
-2. [[son-package]] (TODO Luis)
-3. [[son-validate]] (TODO Luis)
-4. [[son-access]] (TODO Luis)
+2. [son-package](https://github.com/sonata-nfv/son-cli/wiki/son%E2%80%90package) - project packaging
+3. [son-validate]() - validation of SDK projects, packages, services and functions
+4. [[son-access]]() - user authentication, uploading and retrieval of resources from the Service Platform
 5. [[son-monitor]] (TODO Steven)
 6. [son-profile](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Profiler) - deployment of network services on SONATA’s Emulation platform and performance testing
 
