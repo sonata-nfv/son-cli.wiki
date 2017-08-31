@@ -1,12 +1,13 @@
-# Son-CLI Profile Config File
-The config file is a yaml file containing information to be used in Son Profile modules.  
+# Configuring son-profile to use son-emu
+The config file is a YAML file containing information to be used by son-profile.  
 Currently, there is no fixed parser for it, so any keyword can be added. This is done to encourage use of this file for configuration of testing environments.  
 The file can be found in `son-cli/src/son/profile/config.yml`
 
-## General Information
+## Sections of the configuration file
+### General Information
 It contains general information like who wrote it, what version is it using and a description of the file.
 
-## Target Platforms
+### Target Platforms
 Contains a short description as a comment and afterwards descriptions of remote hosts to be used in running experiments.
 
 ### Example Code
@@ -23,7 +24,7 @@ Contains a short description as a comment and afterwards descriptions of remote 
         ssh_user: "ssh_user2"
         ssh_key_loc: "~/.ssh/id_rsa"
 
-### Keyword explanation
+#### Keyword explanation
 
 * `target_platforms` is the keyword the list is identified by (this cannot be changed, otherwise the code wont work)  
 * `host_name_1` and `host_name_2` are identifiers for the host and will be used as the name in code, logs and results  
