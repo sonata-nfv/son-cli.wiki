@@ -14,6 +14,6 @@ This module provides a set of tools to help the developer on the creation, deplo
 
 ## Contact information
 
-* son-workspace, son-project, son-access: Luís Conceição ([@lconceicao](https://github.com/lconceicao))
+* son-workspace, son-package, son-validate, son-access: Luís Conceição ([@lconceicao](https://github.com/lconceicao))
 * son-monitor: Steven Van Rossem ([@stevenvanrossem](https://github.com/stevenvanrossem))
 * son-profile: Manuel Peuster ([@mpeuster](https://github.com/mpeuster)), Steven Van Rossem ([@stevenvanrossem](https://github.com/stevenvanrossem))
