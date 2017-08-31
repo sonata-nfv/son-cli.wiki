@@ -101,7 +101,7 @@ In the following figure we see the results of such a passive profile run.
 Each measurement point indicates one functional test, where the VNF or service was loaded with a fixed traffic rate during a specified period. 
 On the X-axis the average input load is given, on the Y-axis the measured average CPU load. Error bars indicate the 95% confidence interval of the measurement point. We can see that the confidence interval increases as the host is experiencing more load. This is an important indication, as an overloaded host will not generate representative performance data of the VNF skewnessmonitor.
 
-![passive results](fig/D33_sonprofile_passive.PNG)
+![passive results](fig/D33_sonprofile_passive.png)
 
 ### Passive mode options
 The basic usage the passive profiling mode is via following CLI command,
