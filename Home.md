@@ -6,7 +6,8 @@ This module provides a set of tools to help the developer on the creation, deplo
 ## Documentation
 Each tools is driven for a specific purpose, described as follows:
 
-1. [[son-workspace]] (TODO Luis)
+1. [son-workspace](TODO Luis) - Creation and management of a development workspace/environment and creation of projects. A workspace contains user-specific configuration suitable for handling multiple projects and access to multiple SONATA's Service Platforms
+
 2. [[son-package]] (TODO Luis)
 3. [[son-validate]] (TODO Luis)
 4. [[son-access]] (TODO Luis)
