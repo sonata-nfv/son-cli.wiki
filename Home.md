@@ -12,8 +12,7 @@ TODO describe SDK, and son-cli idea
 
 ## Contact information
 
-* son-workspace, son-project, son-access: Luís Conceição (@lconceicao)
-* son-monitor: Steven Van Rossem (@stevenvanrossem)
-* son-profile: Manuel Peuster (@mpeuster), Steven Van Rossem (@stevenvanrossem)
-
+* son-workspace, son-project, son-access: Luís Conceição ([@lconceicao](https://github.com/lconceicao))
+* son-monitor: Steven Van Rossem ([@stevenvanrossem](https://github.com/stevenvanrossem))
+* son-profile: Manuel Peuster ([@mpeuster](https://github.com/mpeuster)), Steven Van Rossem ([@stevenvanrossem](https://github.com/stevenvanrossem))
 
