@@ -4,6 +4,41 @@ The son-workspace tool plays two major roles, the creation and management of a d
 
 The current usage of the tools follows a simple workflow that start with the creation of a workspace. In order to do that, the developer should invoke the son-workspace tool with the `--init` option. This creates a new workspace. The developer should then check the created files and edit them where needed, as the workspace contains personal configurations. The next step is the creation of a project. In order to do so the developer should invoke the son-workspace tool with the `--project` option.
 
+# Workspace configuration
+The workspace configuration keeps distinct information often related with the other CLI tools. The following code shows a default configuration after the creation of a new workspace:
+
+```
+catalogues_dir: catalogues
+configuration_dir: configuration
+default_descriptor_extension: yml
+default_service_platform: sp1
+log_level: INFO
+name: SONATA Workspace
+platforms_dir: platforms
+projects_dir: projects
+schemas_local_master: /home/lconceicao/.son-schema
+schemas_remote_master: https://raw.githubusercontent.com/sonata-nfv/son-schema/master/
+service_platforms:
+  sp1:
+    credentials:
+      password: s0n@t@
+      signature:
+        cert: ''
+        prv_key: ''
+        pub_key: ''
+      token_file: token.txt
+      username: sonata
+    url: http://sp.int3.sonata-nfv.eu:32001
+validate_watchers:
+  test/projects:
+    integrity: true
+    syntax: true
+    topology: true
+    type: project
+version: '0.05'
+```
+
+
 # Usage
 
 This tool is responsible to create workspaces and generate project layouts.
