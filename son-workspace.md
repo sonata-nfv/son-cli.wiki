@@ -4,12 +4,10 @@ The son-workspace tool plays two major roles, the creation and management of a d
 
 The current usage of the tools follows a simple workflow that start with the creation of a workspace. In order to do that, the developer should invoke the son-workspace tool with the `--init` option. This creates a new workspace. The developer should then check the created files and edit them where needed, as the workspace contains personal configurations. The next step is the creation of a project. In order to do so the developer should invoke the son-workspace tool with the `--project` option.
 
-# Workspace configuration
+# Configuration
 The workspace configuration keeps distinct information often related with the other CLI tools. The following code shows a default configuration after the creation of a new workspace:
 
 ```
-catalogues_dir: catalogues
-configuration_dir: configuration
 default_descriptor_extension: yml
 default_service_platform: sp1
 log_level: INFO
@@ -37,7 +35,9 @@ validate_watchers:
     type: project
 version: '0.05'
 ```
-
+For instance, the `service_platforms` configuration tree will be used by the son-access tool for defining authentication parameters in a particular Service Platform. Another example are the `schemas_local_master`, 
+`schemas_remote_master` and `validate_watchers` configurations, used by the son-validate tool to specify the location of the descriptor schemas and projects which will be monitored.
+A comprehensive description of these configuration can be found in the respective tool documentation.
 
 # Usage
 
