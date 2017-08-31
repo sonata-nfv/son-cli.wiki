@@ -4,11 +4,12 @@ TODO describe SDK, and son-cli idea
 
 ## Documentation
 
-1. [[son-workspace]]
-2. [[son-project]]
-3. [[son-access]]
-4. [[son-monitor]]
-5. [son-profile](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Profiler)
+1. [[son-workspace]] (TODO Luis)
+2. [[son-package]] (TODO Luis)
+3. [[son-validate]] (TODO Luis)
+4. [[son-access]] (TODO Luis)
+5. [[son-monitor]] (TODO Steven)
+6. [son-profile](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Profiler)
 
 ## Contact information
 
