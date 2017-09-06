@@ -1,4 +1,4 @@
-The SONATA SDK has a set of monitoring tools available that can gather and centralize monitored metrics into a local database (Prometheus Database). Metrics can be queried from either VNFs deployed in the emulator (son-emu) or in the SONATA platform itself.
+The SONATA SDK has a set of monitoring tools available that can gather and centralize monitored metrics into a local database (Prometheus Database). Metrics can be queried from either VNFs deployed in the emulator (son-emu) or in the SONATA platform itself. After the metric data is stored in the local Prometheus Database, further analysis can take place (eg. using `son-analyze`) to debug or optimize the performance of the monitored VNF or service.
 
 The README file with example usage and source code can be found in the GitHub repo of [son-monitor](https://github.com/sonata-nfv/son-cli/tree/master/src/son/monitor).
 
