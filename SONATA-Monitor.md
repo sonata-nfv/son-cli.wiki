@@ -1,8 +1,7 @@
-The SONATA SDK has a set of monitoring tools available that can gather and centralize monitored metrics into a local database. Metrics can be queried from either VNFs deployed in the emulator (son-emu) or in the SONATA platform itself.
+The SONATA SDK has a set of monitoring tools available that can gather and centralize monitored metrics into a local database (Prometheus Database). Metrics can be queried from either VNFs deployed in the emulator (son-emu) or in the SONATA platform itself.
 
 Example usage and source code can be found in the GitHub repo of [son-monitor](https://github.com/sonata-nfv/son-cli/tree/master/src/son/monitor).
 
-On the wiki we have a page dedicated to the format of the [MSD file](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Monitor:-Monitor-Service-Descriptor-(MSD)).
 
 # Getting data from the SDK Emulator
 
@@ -16,3 +15,7 @@ The SONATA SDK has two possibilities to retrieve monitoring data from the SP:
 These commands are a wrapper for the Gatekeeper API documented [here](https://github.com/sonata-nfv/son-gkeeper/wiki/Function-instance-monitoring-feature)
 
 # Data Visualization using Grafana
+
+An easy graphical presentation of the gathered metrics can be achieved using the Grafana web GUI. This visualizes the queried metrics from the Prometheus database through a web-based GUI. The Grafana framework is started as a Docker container. A Monitoring Service Descriptor (MSD) file describes which metrics need to be visualized and how they should be combined on different graphs. The `son-monitor msd` command parses this MSD file and translates this to a Grafana Dashboard. Grafana is then configured to display this dashboard, using its standard REST API. By default the Grafana REST API and web GUI are available at `http://localhost:3000` on the SDK.
+
+On the wiki we have a page dedicated to the format of the [MSD file](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Monitor:-Monitor-Service-Descriptor-(MSD)).
