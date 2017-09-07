@@ -60,7 +60,7 @@ Some usage examples are as follows:
 `son-validate` can also be executed as a service, providing a RESTful interface to validate objects and retrieve validation reports. `son-validate` API service can be executed in two distinct modes: `stateless` or `local`. Stateless mode will run as a stateless service only and can be instantiated at any remote location. Local mode is designed to run in the developer OS, providing additional functionalities. It aims to provide automatic monitoring and validation of local SDK projects, packages, services and functions. Automatic monitoring and validation can be enabled in workspace configuration, specifying the type of validation and which objects to validate. This functionality watches for changes in the specified objects automatically triggering the validation process as required.
 
 ## Configuration
-The `Dockerfile` for the `son-validate` service lives at the root of son-cli project at `tools/validator.Dockerfile` since it has dependencies with some modules of this project. Configuration is done using the following environment vars inside the `Dockerfile`:
+The `Dockerfile` for the `son-validate` service lives at the root of `son-cli` project at `tools/validator.Dockerfile` since it has dependencies with some modules of this project. Configuration is done using the following environment vars inside the `Dockerfile`:
 * `VAPI_HOST`: the binding IP address for the service, default is 0.0.0.0
 * `VAPI_PORT`: the listening port for the service, default is 5001
 * `VAPI_CACHE_TYPE`: type of caching to be used, default is 'redis'
