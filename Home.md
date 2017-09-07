@@ -3,7 +3,7 @@ Welcome to the repository of the Command-Line-Interface (CLI) tools for the SONA
 ## Documentation
 Each one of these tools is driven for a specific purpose, described as follows:
 
-1. [son-workspace](https://github.com/sonata-nfv/son-cli/wiki/son-workspace) - to create and manage a development workspace/environment and to create projects;
+1. [son-workspace](https://github.com/sonata-nfv/son-cli/wiki/son%E2%80%90workspace) - to create and manage a development workspace/environment and to create projects;
 2. [son-package](https://github.com/sonata-nfv/son-cli/wiki/son%E2%80%90package) - to package projects;
 3. [son-validate]() - to validate the syntax, integrity and topology of SONATA SDK projects, packages, services and functions;
 4. [son-access](https://github.com/sonata-nfv/son-cli/wiki/son%E2%80%90access) - to authenticate in the Service Platform and to upload and retrieve resources from the Service Platform and the Emulation Platform;
