@@ -1,5 +1,4 @@
-The son-validate tool can be used to validate the syntax, integrity and topology of SONATA SDK projects, packages, services and functions.
-son-validate can be used through the CLI or as a micro-service running inside a docker container.
+The `son-validate` tool can be used to validate the syntax, integrity and topology of SONATA SDK projects, packages, services and functions. This tool can be used through the CLI or as a micro-service running inside a docker container (this is the way the Service Platform's [Gatekeeper](https://github.com/sonata-nfv/son-gkeeper) reuses this tool to validate submitted packages).
 
 # son-validate CLI
 The CLI interface is designed for developer usage, allowing to validate SDK projects, package descriptors, service descriptors and function descriptors. It receives the following arguments:
