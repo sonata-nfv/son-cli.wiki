@@ -1,21 +1,21 @@
 Welcome to the repository of the Command-Line-Interface (CLI) tools for the SONATA SDK, [son-cli](https://github.com/sonata-nfv/son-cli/). This module provides a set of tools to help the developer on the creation, deployment and monitoring of services and functions for the SONATA platform.
 
 ## Documentation
-Each tools is driven for a specific purpose, described as follows:
+Each one of these tools is driven for a specific purpose, described as follows:
 
-1. [son-workspace](https://github.com/sonata-nfv/son-cli/wiki/son-workspace) - creation and management of a development workspace/environment and creation of projects
-2. [son-package](https://github.com/sonata-nfv/son-cli/wiki/son%E2%80%90package) - project packaging
-3. [son-validate]() - validate the syntax, integrity and topology of SONATA SDK projects, packages, services and functions
-4. [son-access](https://github.com/sonata-nfv/son-cli/wiki/son%E2%80%90access) - authentication in the Service Platform; uploading and retrieval of resources from the Service Platform and the Emulation Platform
-5. [son-monitor](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Monitor) - gather monitored metrics from network services deployed in the emulator or the service platform.
-6. [son-profile](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Profiler) - deployment of network services on SONATA’s Emulation platform and performance testing
+1. [son-workspace](https://github.com/sonata-nfv/son-cli/wiki/son-workspace) - to create and manage a development workspace/environment and to create projects;
+2. [son-package](https://github.com/sonata-nfv/son-cli/wiki/son%E2%80%90package) - to package projects;
+3. [son-validate]() - to validate the syntax, integrity and topology of SONATA SDK projects, packages, services and functions;
+4. [son-access](https://github.com/sonata-nfv/son-cli/wiki/son%E2%80%90access) - to authenticate in the Service Platform and to upload and retrieve resources from the Service Platform and the Emulation Platform;
+5. [son-monitor](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Monitor) - to gather monitoring metrics from network services deployed in the emulator or in the service platform;
+6. [son-profile](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Profiler) - to deploy network services on SONATA’s Emulation platform and to test its performance.
 
 ## Installation
 
-We currently provide repositories for Ubuntu Trusty (14.04), Ubuntu Xenial (16.04) and CentOS 7. For the remaining OS's please use python setuptools.
+We currently provide repositories for Ubuntu Trusty (14.04), Ubuntu Xenial (16.04) and CentOS 7. For the remaining OS's please use python's setup tools.
 
 ### Ubuntu Trusty (14.04) and Xenial (16.04)
-To install the SONATA CLI toolset in Ubuntu follow these steps:
+To install the SONATA CLI toolset in Ubuntu Trusty (14.04) follow these steps:
 
 1. Add the new GPG key
 	```sh
@@ -23,7 +23,7 @@ To install the SONATA CLI toolset in Ubuntu follow these steps:
 	```
     
 2. Add a source entry for your Ubuntu OS.
-    For now, supported distributions are supported:
+    For now, the following distributions are supported:
     
 - Ubuntu Trusty 14.04 (LTS)
     ```sh
@@ -34,7 +34,7 @@ To install the SONATA CLI toolset in Ubuntu follow these steps:
     ```sh
     echo "deb http://repo.sonata-nfv.eu ubuntu-xenial main" | sudo tee -a /etc/apt/sources.list
     ```
-    
+    *@lconceicao, @steven
 3. Update and install
     ```sh
     sudo apt-get update
