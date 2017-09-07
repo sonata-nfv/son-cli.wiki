@@ -1,7 +1,7 @@
 The `son-validate` tool can be used to validate the syntax, integrity and topology of SONATA SDK projects, packages, services and functions. This tool can be used through the CLI or as a micro-service running inside a docker container (this is the way the Service Platform's [Gatekeeper](https://github.com/sonata-nfv/son-gkeeper) reuses this tool to validate submitted packages).
 
-# son-validate CLI
-The CLI interface is designed for developer usage, allowing to validate SDK projects, package descriptors, service descriptors and function descriptors. It receives the following arguments:
+# Usage
+`son-validate`'s usage is through its CLI interface, which allows validating SDK projects, package descriptors, service descriptors and function descriptors. It receives the following arguments:
 
 ```sh
 usage: son-validate [-h] [-w WORKSPACE_PATH]
@@ -40,15 +40,15 @@ optional arguments:
   --debug               sets verbosity level to debug
 ```
 
-The different levels of validation, namely syntax, integrity and topology can only be used in the following combinations:
+The different validation options (`syntax`, `integrity` and `topology`) can only be used in the following combinations:
 * syntax `-s`
 * syntax and integrity `-si`
 * syntax, integrity and topology `-sit`
 
-The son-validate tool can be used to validate one of the following components:
-* **project** - to validate an SDK project, the `--workspace` parameter must be specified, otherwise the default location `$HOME/.son-workspace` is assumed.
-* **service** - in service validation, if the chosen level of validation comprises more than syntax (integrity or topology), the `--dpath` argument must be specified in order to indicate the location of the VNF descriptor files, referenced in the service. Has a standalone validation of a service, son-validate is not aware of a directory structure, unlike the project validation. Moreover, the `--dext` parameter should also be specified to indicate the extension of descriptor files.
-* **function** - this specifies the validation of an individual VNF. It is also possible to validate multiple functions in bulk contained inside a directory. To if the `--function` is a directory, it will search for descriptor files with the extension specified by parameter `--dext`.
+The `son-validate` tool can be used to validate the following components:
+* **projects** - to validate an SDK project, the `--workspace` parameter must be specified, otherwise the default location `$HOME/.son-workspace` is assumed.
+* **services** - in service validation, if the chosen level of validation comprises more than syntax (integrity or topology), the `--dpath` argument must be specified in order to indicate the location of the VNF descriptor files, referenced in the service. As a standalone service validator, `son-validate` is not aware of a directory structure, unlike the project validation. Moreover, the `--dext` parameter should also be specified to indicate the extension of descriptor files.
+* **functions** - this specifies the validation of an individual VNF descriptor. It is also possible to validate multiple functions in bulk contained inside a directory. So if the `--function` is a directory, it will search for descriptor files with the extension specified by parameter `--dext` and validate them all.
 
 Some usage examples are as follows:
 * validate a project: `son-validate --project /home/sonata/projects/project_X --workspace /home/sonata/.son-workspace`
@@ -56,12 +56,11 @@ Some usage examples are as follows:
 * validate a function: `son-validate --function ./vnfd_file.yml --dext yml`
 * validate multiple functions: `son-validate --function ./vnfds/ --dext yml`
 
-
-# son-validate Service
-son-validate can be executed as a service, providing a RESTful interface to validate objects and retrieve validation reports. son-validate API service can be executed in two distinct modes: `stateless` or `local`. Stateless mode will run as a stateless service only and can be instantiated at any remote location. Local mode is designed to run in the developer OS, providing additional functionalities. It aims to provide automatic monitoring and validation of local SDK projects, packages, services and functions. Automatic monitoring and validation can be enabled in workspace configuration, specifying the type of validation and which objects to validate. This functionallity watches for changes in the specified objects automatically triggering the validation process as required.
+# Validation as a Service
+`son-validate` can also be executed as a service, providing a RESTful interface to validate objects and retrieve validation reports. `son-validate` API service can be executed in two distinct modes: `stateless` or `local`. Stateless mode will run as a stateless service only and can be instantiated at any remote location. Local mode is designed to run in the developer OS, providing additional functionalities. It aims to provide automatic monitoring and validation of local SDK projects, packages, services and functions. Automatic monitoring and validation can be enabled in workspace configuration, specifying the type of validation and which objects to validate. This functionality watches for changes in the specified objects automatically triggering the validation process as required.
 
 ## Configuration
-The Dockerfile for the son-validate service lives at the root of son-cli project at `tools/validator.Dockerfile` since it has dependencies with some modules of this project. Configuration is done using the following environment vars inside the Dockerfile:
+The `Dockerfile` for the `son-validate` service lives at the root of son-cli project at `tools/validator.Dockerfile` since it has dependencies with some modules of this project. Configuration is done using the following environment vars inside the `Dockerfile`:
 * `VAPI_HOST`: the binding IP address for the service, default is 0.0.0.0
 * `VAPI_PORT`: the listening port for the service, default is 5001
 * `VAPI_CACHE_TYPE`: type of caching to be used, default is 'redis'
@@ -227,7 +226,7 @@ The service API accepts the following requests:
         ```
 
 # Event configuration
-son-validate enables the customization of validation issues to be reported by a user-defined level of importance. Each possible validation event can be configured to be reported as `error`, `warning` or `none` (to not report).
+`son-validate` enables the customization of validation events to be reported by a user-defined level of importance. Each possible validation event can be configured to be reported as `error`, `warning` or `none` (not to report).
 Event configuration is defined in the file `eventcfg.yml`. For now, it can only be configured statically but in the future we aim to support a dynamic configuration through the CLI and service API.
 The validation events are defined as follows:
 * SDK Project related
