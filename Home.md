@@ -5,7 +5,7 @@ Each one of these tools is driven for a specific purpose, described as follows:
 
 1. [son-workspace](https://github.com/sonata-nfv/son-cli/wiki/son%E2%80%90workspace) - to create and manage a development workspace/environment and to create projects;
 2. [son-package](https://github.com/sonata-nfv/son-cli/wiki/son%E2%80%90package) - to package projects;
-3. [son-validate]() - to validate the syntax, integrity and topology of SONATA SDK projects, packages, services and functions;
+3. [son-validate](https://github.com/sonata-nfv/son-cli/wiki/son%E2%80%90validate) - to validate the syntax, integrity and topology of SONATA SDK projects, packages, services and functions;
 4. [son-access](https://github.com/sonata-nfv/son-cli/wiki/son%E2%80%90access) - to authenticate in the Service Platform and to upload and retrieve resources from the Service Platform and the Emulation Platform;
 5. [son-monitor](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Monitor) - to gather monitoring metrics from network services deployed in the emulator or in the service platform;
 6. [son-profile](https://github.com/sonata-nfv/son-cli/wiki/SONATA-Profiler) - to deploy network services on SONATA’s Emulation platform and to test its performance.
