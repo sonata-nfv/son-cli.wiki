@@ -15,7 +15,7 @@ Each one of these tools is driven for a specific purpose, described as follows:
 We currently provide repositories for Ubuntu Trusty (14.04), Ubuntu Xenial (16.04) and CentOS 7. For the remaining OS's please use python's setup tools.
 
 ### Ubuntu Trusty (14.04) and Xenial (16.04)
-To install the SONATA CLI toolset in Ubuntu Trusty (14.04) follow these steps:
+To install the SONATA CLI toolset in Ubuntu, please follow these steps:
 
 1. Add the new GPG key
 	```sh
@@ -34,7 +34,7 @@ To install the SONATA CLI toolset in Ubuntu Trusty (14.04) follow these steps:
     ```sh
     echo "deb http://repo.sonata-nfv.eu ubuntu-xenial main" | sudo tee -a /etc/apt/sources.list
     ```
-    *@lconceicao, @steven
+
 3. Update and install
     ```sh
     sudo apt-get update
