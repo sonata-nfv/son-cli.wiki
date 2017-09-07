@@ -1,11 +1,15 @@
-The son-workspace tool plays two major roles, the creation and management of a development workspace/environment and the creation of projects. A workspace contains a user-specific configuration which can be used for the creation and maintenance of multiple projects.
+The son-workspace tool plays two major roles:
+1. to create and manage a development workspace/environment;
+1. to create projects.
+
+A workspace contains a user-specific configuration which can be used for the creation and maintenance of multiple projects.
 
 # Workflow
 
-The current usage of the tools follows a simple workflow that start with the creation of a workspace. In order to do that, the developer should invoke the son-workspace tool with the `--init` option. This creates a new workspace. The developer should then check the created files and edit them where needed, as the workspace contains personal configurations. The next step is the creation of a project. In order to do so the developer should invoke the son-workspace tool with the `--project` option.
+The current usage of all these tools follow a simple workflow that start with the creation of a workspace. In order to do that, the developer should invoke the son-workspace tool with the `--init` option. The developer should then check the created files and edit them where needed, as the workspace contains personal configurations. The next step is to create a project. In order to do so the developer should invoke the son-workspace tool with the `--project` option.
 
 # Configuration
-The workspace configuration keeps distinct information often related with the other CLI tools. The following code shows a default configuration after the creation of a new workspace:
+The workspace configuration keeps distinct information often related with the other CLI tools. The following code shows the default configuration after the creation of a new workspace:
 
 ```
 default_descriptor_extension: yml
@@ -35,8 +39,7 @@ validate_watchers:
     type: project
 version: '0.05'
 ```
-For instance, the `service_platforms` configuration tree will be used by the son-access tool for defining authentication parameters in a particular Service Platform. Another example are the `schemas_local_master`, 
-`schemas_remote_master` and `validate_watchers` configurations, used by the son-validate tool to specify the location of the descriptor schemas and projects which will be monitored.
+For instance, the `service_platforms` configuration tree will be used by the [son-access](https://github.com/sonata-nfv/son-cli/wiki/son‐access) tool for defining authentication parameters in a particular Service Platform. Another example are the `schemas_local_master`, `schemas_remote_master` and `validate_watchers` configurations, used by the [son-validate](https://github.com/sonata-nfv/son-cli/wiki/son‐validate) tool to specify the location of the descriptor schemas and projects which will be monitored.
 A comprehensive description of these configuration can be found in the documentation of the respective tool.
 
 # Usage
@@ -68,5 +71,5 @@ Example on how to create an workspace and a project:
 	son-workspace --workspace /home/user/workspace/ws1 --project /home/user/workspace/ws1/projects/p1
 ```
 
-This example creates the workspace 'ws1' and a project 'p1' associated with it.
+This example creates the workspace `ws1` and a project `p1` associated with it.
 
