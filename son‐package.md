@@ -1,19 +1,18 @@
-The son-package tool has the main role of packaging a project, making it ready and available for instantiation in the Service Platform.
-
+The `son-package` tool has the main role of packaging a project, making it ready and available for the submission to the Service Platform.
 
 # Workflow
 
-The packaging is done using the son-package tool with the `--project` argument. During the packaging process, the project must be verified regarding external dependencies, which may not be present in the developer file system. 
+The packaging is done using the `son-package` tool with the `--project` argument. During the packaging process, the project must be verified regarding external dependencies, which may not be present in the developer's file system. 
 
-External dependencies, such as VNF descriptors, should be retrieved from the Service Platform using the son-access tool. son-packages silently uses this tool to retrieve external dependencies as long as the developer has the right access credentials configured in the workspace.
+External dependencies, such as VNF descriptors, should be retrieved from the Service Platform using the `son-access` tool. The `son-package` silently uses this tool to retrieve external dependencies as long as the developer has the right access credentials configured in the workspace.
 
 The service and function descriptors of the project are validated using the son-validate tool and the package file is created.
 
 # Usage
 
-This tool delivers a ZIP file compiling all the required descriptors of specified the project and workspace.
+This tool delivers a ZIP file containing all the required descriptors of the given project and workspace.
 
-The generated file structure follows the format defined in the package-descriptor of the son-schema repository (https://github.com/sonata-nfv/son-schema/tree/master/package-descriptor). Please check folder examples for a demo package.
+The generated file structure follows the format defined in the [package-descriptor of the `son-schema` repository](https://github.com/sonata-nfv/son-schema/tree/master/package-descriptor). Please check the [`examples` folder](https://github.com/sonata-nfv/son-schema/tree/master/package-descriptor/examples).
 
 ```sh
 usage: son-package [-h] [--workspace WORKSPACE] [--project PROJECT]
@@ -37,4 +36,4 @@ optional arguments:
   -n NAME, --name NAME  create the package with the specific name
 ```
 
-son-package will create a package inside the DESTINATION directory. If DESTINATION is not specified, the package will be deployed at <project root/target>.
+`son-package` will create a package inside the DESTINATION directory. If DESTINATION is not specified, the package will be deployed at <project root/target>.
