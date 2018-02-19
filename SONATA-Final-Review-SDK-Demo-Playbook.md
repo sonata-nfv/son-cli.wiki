@@ -24,7 +24,7 @@ git pull --rebase upstream master
 
 ```sh
 source son-cli/venv/bin/activate
-``
+```
 
 
 ## Playbook
