@@ -33,6 +33,15 @@ source son-cli/venv/bin/activate
 
 ### Step 2: Foo bar
 
+### Step X: Validate the service(s)
+
+```sh
+# service 1
+son-validate --project son-vcdn-pilot/projects/son-vcdn-genericplacement
+# service 2
+son-validate --project son-vcdn-pilot/projects/son-vcdn-placementssm
+```
+
 ### Step X: Package the service(s)
 
 ```sh
