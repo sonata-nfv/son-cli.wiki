@@ -20,12 +20,30 @@ To reflect last minute changes on the descriptors, always update the vcdn pilot 
 git pull --rebase upstream master
 ```
 
+### Activate `virtualenv`
+
+```sh
+source son-cli/venv/bin/activate
+``
+
 
 ## Playbook
 
 ### Step 1: Foo bar
 
 ### Step 2: Foo bar
+
+### Step X: Package the service(s)
+
+```sh
+# package 1
+son-package --project son-vcdn-pilot/projects/son-vcdn-genericplacement
+
+# package 2
+son-package --project son-vcdn-pilot/projects/son-vcdn-placementssm
+```
+
+### Step X: On-board the service(s)
 
 ## Videos
 
