@@ -14,7 +14,7 @@ git clone https://github.com/sonata-nfv/son-vcdn-pilot.git
 ```
 ### Update/refresh
 
-To reflect last minute changes on the descriptors, always update the vcdn pilot repo.
+To reflect last minute changes on the descriptors, always update the vcdn pilot folder.
 
 ```sh
 git pull --rebase upstream master
