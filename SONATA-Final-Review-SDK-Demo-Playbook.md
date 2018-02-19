@@ -29,6 +29,7 @@ source son-cli/venv/bin/activate
 ### Launch GUI Validator
 
 ```sh
+# TODO mount local projects as volume
 docker run -d -p 8080:8080 -p 5050:5050 --name son-validate-gui sonatanfv/son-validate-gui
 ```
 
