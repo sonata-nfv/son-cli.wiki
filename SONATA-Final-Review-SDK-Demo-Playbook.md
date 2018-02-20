@@ -38,6 +38,10 @@ docker run -d -p 8080:8080 -p 5050:5050 -v /home/sonata/son-vcdn-pilot/projects:
 sudo ./vpn.sh 
 ```
 
+### Add some errors to the descriptors
+
+todo
+
 ## Playbook
 
 ### Step 1: Open the vCDN project in a editor
@@ -47,9 +51,8 @@ subl son-vcdn-pilot/projects/son-vcdn-genericplacement
 subl son-vcdn-pilot/projects/son-vcdn-placementssm
 ```
 
-### Step 2: Foo bar
-
-### Step X: Validate the service(s) using CLI
+### Step 2: Validation
+#### Step 2.1: Validate the service(s) using CLI
 
 ```sh
 # service 1
@@ -58,7 +61,7 @@ son-validate --project son-vcdn-pilot/projects/son-vcdn-genericplacement
 son-validate --project son-vcdn-pilot/projects/son-vcdn-placementssm
 ```
 
-### Step X: Validate the service(s) using GUI
+#### Step 2.2: Validate the service(s) using GUI
 
 * Open Firefox and navigate to `127.0.0.1:8080` or click on *SONATA Validator GUI* shortcut.
 * Click: *New Validation*
@@ -66,7 +69,20 @@ son-validate --project son-vcdn-pilot/projects/son-vcdn-placementssm
 * Set path: `/projects/son-vcdn-genericplacement` or `/projects/son-vcdn-placementssm`
 * Click: *Validate*
 
-### Step X: Package the service(s)
+#### Step 2.3: Fix the error(s) found during validation
+
+TODO
+
+#### Step 2.4: Validate the service(s) using CLI (again)
+
+```sh
+# service 1
+son-validate --project son-vcdn-pilot/projects/son-vcdn-genericplacement
+# service 2
+son-validate --project son-vcdn-pilot/projects/son-vcdn-placementssm
+```
+
+### Step 3: Package the service(s)
 
 ```sh
 # package 1
@@ -76,13 +92,15 @@ son-package --project son-vcdn-pilot/projects/son-vcdn-genericplacement
 son-package --project son-vcdn-pilot/projects/son-vcdn-placementssm
 ```
 
-### Step X: On-board the service(s)
+### Step 4: On-board the service(s)
 
+#### Step 4.1: Authentication
 Log into the remote service platform.
 ```sh
 son-access auth -u sonata -p 1234
 ```
 
+#### Step 4.2: Package upload
 Upload the packages:
 ```sh
 son-access push --upload eu.sonata-nfv.son-vcdn-genericplacement.0.1.son
