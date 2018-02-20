@@ -40,7 +40,46 @@ sudo ./vpn.sh
 
 ### Add some errors to the descriptors
 
-todo
+#### NSD
+
+File: `son-vcdn-pilot/projects/son-vcdn-genericplacement/sources/nsd/son-vcdn-genericplacement.yml`
+
+```yaml
+# point to wrong VNF
+network_functions:
+  - vnf_id: "vnf_vtc"
+    vnf_vendor: "de.sonata-nfv"  # 'de' should be 'eu'
+    vnf_name: "vtc-vnf"
+    vnf_version: "0.2"
+
+# use wrong connection points
+virtual_links:
+  - id: "vlmgmt"
+    connectivity_type: "E-LAN"
+    connection_points_reference:
+      - "vnf_vtc:cpmgmtt"  # 'cpmgmtt' should be 'cpmgmtt'
+      - "vnf_vcc:cpmgmt"
+      - "vnf_vtu:cpmgmt"  
+      - "nscpmgmt"
+
+# have a messed-up VNFFP
+    network_forwarding_paths:
+      - fp_id: "ns:fg01:fp01" # Incoming User Requests (for service) vtc-vcc plus the 
+        policy: "none"
+        connection_points:
+          - connection_point_ref: "nscpinput"
+            position: 1
+          - connection_point_ref: "vnf_vtc:cpinput"
+            position: 2
+          - connection_point_ref: "vnf_vtc:cpoutput"
+            position: 3
+          - connection_point_ref: "vnf_vtc:cpinput"  # 'vnf_vtc:cpinput' should be 'vnf_vcc:cpinput'
+            position: 4 
+          - connection_point_ref: "vnf_vcc:cpinput"
+            position: 5
+          - connection_point_ref: "nscpoutput"
+            position: 6
+```
 
 ## Playbook
 
