@@ -48,7 +48,7 @@ File: `son-vcdn-pilot/projects/son-vcdn-genericplacement/sources/nsd/son-vcdn-ge
 # point to wrong VNF
 network_functions:
   - vnf_id: "vnf_vtc"
-    vnf_vendor: "de.sonata-nfv"  # 'de' should be 'eu'
+    vnf_vendor: "de.sonata-nfv"  # BUG 'de' should be 'eu'
     vnf_name: "vtc-vnf"
     vnf_version: "0.2"
 
@@ -57,7 +57,7 @@ virtual_links:
   - id: "vlmgmt"
     connectivity_type: "E-LAN"
     connection_points_reference:
-      - "vnf_vtc:cpmgmtt"  # 'cpmgmtt' should be 'cpmgmtt'
+      - "vnf_vtc:cpmgmtt"  # BUG 'cpmgmtt' should be 'cpmgmtt'
       - "vnf_vcc:cpmgmt"
       - "vnf_vtu:cpmgmt"  
       - "nscpmgmt"
@@ -73,7 +73,7 @@ virtual_links:
             position: 2
           - connection_point_ref: "vnf_vtc:cpoutput"
             position: 3
-          - connection_point_ref: "vnf_vtc:cpinput"  # 'vnf_vtc:cpinput' should be 'vnf_vcc:cpinput'
+          - connection_point_ref: "vnf_vtc:cpinput"  # BUG 'vnf_vtc:cpinput' should be 'vnf_vcc:cpinput'
             position: 4 
           - connection_point_ref: "vnf_vcc:cpinput"
             position: 5
