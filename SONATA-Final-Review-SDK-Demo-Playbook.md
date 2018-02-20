@@ -76,3 +76,14 @@ TBD
 ## Other references
 
 TBD
+
+## Optional
+
+### SONATA Editor
+
+```sh
+cd son-editor-backend
+docker-compose up
+```
+
+Browse: `http://localhost`
