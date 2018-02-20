@@ -81,6 +81,7 @@ virtual_links:
             position: 6
 ```
 
+
 ## Playbook
 
 ### Step 1: Open the vCDN project in a editor
@@ -145,6 +146,14 @@ Upload the packages:
 son-access push --upload eu.sonata-nfv.son-vcdn-genericplacement.0.1.son
 son-access push --upload eu.sonata-nfv.son-vcdn-placementssm.0.1.son 
 ```
+
+### Step 5: Show package in BSS
+
+* Browse: https://sp.int3.sonata-nfv.eu:25001
+* demo, demo
+* show package
+
+Demo ends here so that the vCDN demo can continue ...
 
 ## Videos
 
