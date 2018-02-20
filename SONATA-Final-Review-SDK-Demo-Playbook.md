@@ -73,6 +73,17 @@ son-package --project son-vcdn-pilot/projects/son-vcdn-placementssm
 
 ### Step X: On-board the service(s)
 
+Log into the remote service platform.
+```sh
+son-access auth -u sonata -p 1234
+```
+
+Upload the packages:
+```sh
+son-access push --upload eu.sonata-nfv.son-vcdn-genericplacement.0.1.son
+son-access push --upload eu.sonata-nfv.son-vcdn-placementssm.0.1.son 
+```
+
 ## Videos
 
 TBD
