@@ -50,10 +50,10 @@ son-validate --project son-vcdn-pilot/projects/son-vcdn-placementssm
 ### Step X: Validate the service(s) using GUI
 
 * Open Firefox and navigate to `127.0.0.1:8080` or click on *SONATA Validator GUI* shortcut.
-* Click *New Validation*
+* Click: *New Validation*
 * Check: *Syntax*, *Integrity*, and *Topology*
 * Set path: `/projects/son-vcdn-genericplacement` or `/projects/son-vcdn-placementssm`
-* Click *Validate*
+* Click: *Validate*
 
 ### Step X: Package the service(s)
 
