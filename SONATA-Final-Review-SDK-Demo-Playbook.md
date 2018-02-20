@@ -73,6 +73,8 @@ TBD
 
 ## Pre-installed virtual machine
 
+* Ask: Manuel Peuster (manuel . peuster @ upb . de)
+
 ## Other references
 
 TBD
