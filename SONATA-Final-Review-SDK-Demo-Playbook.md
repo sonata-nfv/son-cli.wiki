@@ -73,7 +73,9 @@ TBD
 
 ## Pre-installed virtual machine
 
+* Cannot be made public due to credentials contained in the VM.
 * Ask: Manuel Peuster (manuel . peuster @ upb . de)
+
 
 ## Other references
 
