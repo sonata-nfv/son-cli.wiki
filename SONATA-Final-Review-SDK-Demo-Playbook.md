@@ -29,8 +29,7 @@ source son-cli/venv/bin/activate
 ### Launch GUI Validator
 
 ```sh
-# TODO mount local projects as volume
-docker run -d -p 8080:8080 -p 5050:5050 --name son-validate-gui sonatanfv/son-validate-gui
+docker run -d -p 8080:8080 -p 5050:5050 -v /home/sonata/son-vcdn-pilot/projects:/projects --name son-validate-gui sonatanfv/son-validate-gui
 ```
 
 ## Playbook
@@ -39,7 +38,7 @@ docker run -d -p 8080:8080 -p 5050:5050 --name son-validate-gui sonatanfv/son-va
 
 ### Step 2: Foo bar
 
-### Step X: Validate the service(s)
+### Step X: Validate the service(s) using CLI
 
 ```sh
 # service 1
@@ -47,6 +46,14 @@ son-validate --project son-vcdn-pilot/projects/son-vcdn-genericplacement
 # service 2
 son-validate --project son-vcdn-pilot/projects/son-vcdn-placementssm
 ```
+
+### Step X: Validate the service(s) using GUI
+
+* Open Firefox and navigate to `127.0.0.1:8080` or click on *SONATA Validator GUI* shortcut.
+* Click *New Validation*
+* Check: *Syntax*, *Integrity*, and *Topology*
+* Set path: `/projects/son-vcdn-genericplacement` or `/projects/son-vcdn-placementssm`
+* Click *Validate*
 
 ### Step X: Package the service(s)
 
