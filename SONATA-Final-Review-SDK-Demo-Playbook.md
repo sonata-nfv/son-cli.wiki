@@ -40,7 +40,12 @@ sudo ./vpn.sh
 
 ## Playbook
 
-### Step 1: Foo bar
+### Step 1: Open the vCDN project in a editor
+
+```sh
+subl son-vcdn-pilot/projects/son-vcdn-genericplacement
+subl son-vcdn-pilot/projects/son-vcdn-placementssm
+```
 
 ### Step 2: Foo bar
 
