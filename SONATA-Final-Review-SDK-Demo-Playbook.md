@@ -157,7 +157,7 @@ Demo ends here so that the vCDN demo can continue ...
 
 ## Videos
 
-* Backup video:  https://www.amazon.de/clouddrive/share/R0I2Oq0mszQmAnTCcDyTOU6SfTkRmbEVcPDhCp2Iuq8
+* [Backup video v1](https://www.amazon.de/clouddrive/share/R0I2Oq0mszQmAnTCcDyTOU6SfTkRmbEVcPDhCp2Iuq8)
 
 ## Pre-installed virtual machine
 
