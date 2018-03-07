@@ -29,7 +29,7 @@ source son-cli/venv/bin/activate
 ### Launch GUI Validator
 
 ```sh
-docker run -d -p 8080:8080 -p 5050:5050 -v /home/sonata/son-vcdn-pilot/projects:/projects --name son-validate-gui sonatanfv/son-validate-gui
+docker run -d --rm -p 8080:8080 -p 5050:5050 -v /home/sonata/son-vcdn-pilot/projects:/projects --name son-validate-gui sonatanfv/son-validate-gui
 ```
 
 ### Connect to SONATA VPN
