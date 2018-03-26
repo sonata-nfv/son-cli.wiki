@@ -42,7 +42,7 @@ sudo ./vpn.sh
 
 #### NSD
 
-File: `son-vcdn-pilot/projects/son-vcdn-genericplacement/sources/nsd/son-vcdn-genericplacement.yml`
+File: `son-vcdn-pilot/projects/son-vcdn-placementssm/sources/nsd/son-vcdn-placementssm.yml`
 
 ```yaml
 # point to wrong VNF
@@ -111,7 +111,7 @@ son-validate --project son-vcdn-pilot/projects/son-vcdn-placementssm
 
 #### Step 2.3: Fix the error(s) found during validation
 
-TODO
+(see son-validate output)
 
 #### Step 2.4: Validate the service(s) using CLI (again)
 
